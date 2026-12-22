@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Hardcut
+GenericName=Video Editor
+Comment=Edit videos
+Exec=@BIN@ %f
+Icon=hardcut
+Terminal=false
+Categories=AudioVideo;Video;AudioVideoEditing;
+Keywords=video;edit;montage;cut;
+MimeType=application/x-hardcut;
+StartupWMClass=hardcut

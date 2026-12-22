@@ -1,0 +1,50 @@
+#![allow(dead_code)]
+//! Code points in the bundled Lucide icon font.
+macro_rules! icons {
+    ($($n:ident $c:literal)*) => {
+        $(pub const $n: &str = $c;)*
+    };
+}
+icons! {
+    PLAY "\u{e13c}"
+    PAUSE "\u{e12e}"
+    SKIP_BACK "\u{e15f}"
+    SKIP_FORWARD "\u{e160}"
+    SCISSORS "\u{e14e}"
+    UNDO "\u{e2a1}"
+    REDO "\u{e2a0}"
+    MAGNET "\u{e2b5}"
+    PLUS "\u{e13d}"
+    TRASH "\u{e18e}"
+    COPY "\u{e09e}"
+    FILM "\u{e0d0}"
+    TYPE "\u{e198}"
+    SPARKLES "\u{e412}"
+    BLEND "\u{e59c}"
+    MUSIC "\u{e122}"
+    IMAGE "\u{e0f6}"
+    FOLDER "\u{e247}"
+    DOWNLOAD "\u{e0b2}"
+    VOLUME "\u{e1ab}"
+    MUTE "\u{e1ac}"
+    EYE "\u{e0ba}"
+    EYE_OFF "\u{e0bb}"
+    LOCK "\u{e10b}"
+    UNLOCK "\u{e10c}"
+    DIAMOND "\u{e2d2}"
+    SEARCH "\u{e151}"
+    ZOOM_IN "\u{e1b6}"
+    ZOOM_OUT "\u{e1b7}"
+    LAYERS "\u{e529}"
+    SAVE "\u{e14d}"
+    CHEVRON_DOWN "\u{e06d}"
+    CLOSE "\u{e1b2}"
+    MAXIMIZE "\u{e112}"
+    FLAG "\u{e0d1}"
+    WAVE "\u{e55b}"
+    STEP_BACK "\u{e3e9}"
+    STEP_FORWARD "\u{e3ea}"
+    PALETTE "\u{e1dd}"
+    RESET "\u{e148}"
+    ZAP "\u{e1b4}"
+}
