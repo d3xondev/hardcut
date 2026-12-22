@@ -60,6 +60,10 @@ hardcut presets                                                   # every preset
 
 Preview copies are kept in `~/.cache/hardcut` and can be deleted at any time. The last session is saved in `~/.local/share/hardcut`.
 
+## Licence
+
+You may use, change and share Hardcut for free, but you may not sell it. Videos you make with it are yours, and you may sell those. The full terms are in [LICENSE](LICENSE) (MIT with the Commons Clause).
+
 ## Third-party assets
 
 The bundled fonts are under the SIL Open Font License ([text fonts](assets/fonts/OFL.txt), [interface fonts](assets/ui/OFL.txt)). The icons are from [Lucide](https://lucide.dev) ([licence](assets/ui/LUCIDE-LICENSE.txt)).

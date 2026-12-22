@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2024"
 description = "A desktop video editor for montages, rendered on the GPU"
 repository = "https://github.com/d3xondev/hardcut"
+license-file = "LICENSE"
 publish = false
 
 [dependencies]
